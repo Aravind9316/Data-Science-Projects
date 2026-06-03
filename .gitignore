@@ -1,0 +1,6 @@
+# Cached OWID dataset downloaded at runtime
+owid-covid-data.csv
+
+# Python
+__pycache__/
+*.pyc
